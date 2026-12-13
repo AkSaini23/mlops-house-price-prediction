@@ -29,12 +29,12 @@ The main goal of this project is to help renters and landlords judge whether a m
 
 ## Objectives and KPIs
 
-| ID | Objective| KPI / success criterion | Link to BR |
+| ID | Objective| KPI / success criterion | Linked requirements |
 |-|-|-|-|
 | BO1|Provide rent estimates that are close to real prices | MAPE < 15% on the test set| BR1 |
 | BO2|Show whether an asking rent is too high, fair or too low| Every prediction with an asking rent is labelled under, fair or overpriced | BR2 |
 | BO3|Explain each estimate so users can trust it | Top influencing factors shown for every prediction | BR3|
-| BO4|Deliver a deployed system that can be monitored and retrained | Latency approx 1s. API and UI running in Docker and dashboard working | BR5 |
+| BO4|Deliver a deployed system that can be monitored and retrained | Latency approx 1s. API and UI running in Docker and dashboard working | NFR1, OR1, OR8, OR9 |
 
 These thresholds are the first estimates. Once we have explore the data then we will update it.
 

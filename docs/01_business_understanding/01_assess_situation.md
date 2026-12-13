@@ -24,6 +24,7 @@ We already have structured information about properties and their characteristic
 ## 4. Resources
 
 - **Data:** [Kaggle USA Housing Listings Dataset](https://www.kaggle.com/datasets/austinreese/usa-housing-listings/data)
+
 |Item|Content |
 |-|-|
 |Data| Kaggle USA Housing Listings|
@@ -39,5 +40,5 @@ We already have structured information about properties and their characteristic
 
 
 Major Risks that might delay the project are mostly related to data: 
-* Data Contians many duplicate/Null values, which makes it difficult to train a model.
+* Data Contains many duplicate/Null values, which makes it difficult to train a model.
 * We can't achive our target, if our data is not very informative.
