@@ -14,4 +14,5 @@ MLOps-based-Data-Science-Process-Model/
 
 
 #Data
-data/
+data/**/*.zip
+data/**/*.csv
