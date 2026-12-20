@@ -11,3 +11,8 @@ wheels/
 
 .DS_Store
 MLOps-based-Data-Science-Process-Model/
+
+
+#Data
+data/**/*.zip
+data/**/*.csv
